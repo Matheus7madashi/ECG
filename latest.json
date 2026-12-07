@@ -1,0 +1,15 @@
+{
+  "version": "6.1",
+  "mandatory": true,
+  "download": "https://github.com/Matheus7madashi/ECG/releases/download/v6.1/update.zip",
+  "sha256": "a2402fa4ea94ce4b025e517a55393bfd9b78eab0ef6102e9ba098871395ff059",
+  "size": 163785128,
+  "release_date": "2026-12-07",
+  "changelog": [
+    "Licença: excluir ou bloquear no painel surte efeito na próxima abertura do app",
+    "Licença: validação online na abertura (4 s) — servidor fora do ar não trava mais",
+    "Atualização: endereço próprio (arquivo atualizacao.api) — não depende de VPS",
+    "Chat: o servidor de licenças agora também serve o chat",
+    "Chat: mensagens de erro mostram a causa real em vez de culpar a licença"
+  ]
+}
