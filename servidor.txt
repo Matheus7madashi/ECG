@@ -1,0 +1,6 @@
+# Endereco do SERVIDOR DE LICENCAS do Eclipse Gamer.
+# Publicado no canal de atualizacao (GitHub Pages).
+# O app le este arquivo na abertura e usa a URL da ultima linha.
+# Trocar o host do servidor = publicar este arquivo de novo.
+
+https://peer-driver-burton-agency.trycloudflare.com/api/v1
