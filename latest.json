@@ -1,9 +1,9 @@
 {
-  "version": "6.2",
+  "version": "6.3",
   "mandatory": true,
-  "download": "https://github.com/Matheus7madashi/ECG/releases/download/v6.2/update.zip",
-  "sha256": "b26052c662e1239ce935525de14576bdaa0799640e87e26649f6e46518aea8aa",
-  "size": 163782837,
+  "download": "https://github.com/Matheus7madashi/ECG/releases/download/v6.3/update.zip",
+  "sha256": "e3b3ad26f455c70b5cd1088a464a98da93cc3ac443a5532a03896170b4712748",
+  "size": 163782114,
   "release_date": "2026-12-07",
   "changelog": [
     "Licença: excluir ou bloquear no painel surte efeito na próxima abertura do app",
