@@ -1,9 +1,9 @@
 {
-  "version": "6.7",
+  "version": "6.8",
   "mandatory": true,
-  "download": "https://github.com/Matheus7madashi/ECG/releases/download/v6.7/update.zip",
-  "sha256": "40d8285dfbf0cd58149aefc3da5000af010595d27d4c0c182e525b6c906ce2bd",
-  "size": 163787675,
+  "download": "https://github.com/Matheus7madashi/ECG/releases/download/v6.8/update.zip",
+  "sha256": "9319d911180bcec7fdf1d3e44075feeeef281846c2a985b680e3fa973134d6af",
+  "size": 163792428,
   "release_date": "2026-12-08",
   "changelog": [
     "CHAT: a chave de licença dos outros clientes não aparece mais na sala — o servidor manda o identificador público do perfil (nenhum jogador enxerga a chave de ninguém)",
