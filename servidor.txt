@@ -3,4 +3,4 @@
 # O app le este arquivo na abertura e usa a URL da ultima linha.
 # Trocar o host do servidor = publicar este arquivo de novo.
 
-https://complement-participant-spirits-this.trycloudflare.com/api/v1
+
