@@ -3,4 +3,4 @@
 # O app le este arquivo na abertura e usa a URL da ultima linha.
 # Trocar o host do servidor = publicar este arquivo de novo.
 
-https://saved-systematic-filtering-essence.trycloudflare.com/api/v1
+https://older-creativity-surrey-klein.trycloudflare.com/api/v1
