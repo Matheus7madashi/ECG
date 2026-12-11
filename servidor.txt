@@ -3,4 +3,4 @@
 # O app le este arquivo na abertura e usa a URL da ultima linha.
 # Trocar o host do servidor = publicar este arquivo de novo.
 
-https://pontiac-tax-mailto-carlo.trycloudflare.com/api/v1
+https://cottages-craps-specializing-eight.trycloudflare.com/api/v1
